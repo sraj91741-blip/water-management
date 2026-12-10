@@ -1,0 +1,774 @@
+
+/* ==============================
+   GOOGLE FONT
+============================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==============================
+   ROOT VARIABLES
+============================== */
+:root {
+    --primary: #198754;
+    --dark-green: #12643e;
+    --light-green: #e9f7ef;
+    --dark: #18352a;
+    --white: #ffffff;
+    --gray: #666666;
+    --light-gray: #f5f7f5;
+}
+
+/* ==============================
+   GLOBAL SETTINGS
+============================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark);
+    background: var(--white);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+section {
+    width: 100%;
+}
+
+/* ==============================
+   NAVBAR
+============================== */
+.navbar {
+    background: var(--dark);
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    color: var(--primary);
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.navbar-brand:hover {
+    color: var(--dark-green);
+}
+
+.menu-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-left: auto;
+}
+
+.menu-links a {
+    color: var(--dark);
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu-links a:hover,
+.menu-links a.active {
+    color: var(--primary);
+}
+
+.menu-links .nav-btn {
+    background: var(--primary);
+    color: var(--white);
+    padding: 9px 20px;
+    border-radius: 5px;
+}
+
+.menu-links .nav-btn:hover {
+    background: var(--dark-green);
+    color: var(--white);
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: var(--primary);
+}
+
+/* ==============================
+   HERO SECTION
+============================== */
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    background-image:
+        linear-gradient(rgba(0, 40, 20, 0.555),
+                        rgba(0, 40, 20, 0.37)),
+        url("https://www.miamidadepa.gov/resources-pa/images/slider/agriculture-banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+    color: var(--dark);
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+.btn-green {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--white);
+    padding: 11px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-green:hover {
+    background: var(--dark-green);
+    color: var(--white);
+}
+
+/* ==============================
+   SECTION TITLE
+============================== */
+.section-title {
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: var(--gray);
+    font-size: 15px;
+}
+
+/* ==============================
+   CATEGORY CARDS
+============================== */
+.category-card {
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    height: 100%;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+}
+
+.category-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.category-content {
+    padding: 22px;
+}
+
+.category-content h4 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.category-content p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.category-content a {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* ==============================
+   PRODUCT CARDS
+============================== */
+.product-card {
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+}
+
+.product-img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background: var(--white);
+    padding: 15px;
+}
+
+.product-content {
+    padding: 20px;
+}
+
+.product-content h5 {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.product-price {
+    color: var(--primary);
+    font-size: 19px;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.product-btn {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--white);
+    padding: 9px 18px;
+    border-radius: 5px;
+}
+
+.product-btn:hover {
+    background: var(--dark-green);
+    color: var(--white);
+}
+
+/* ==============================
+   ABOUT SECTION
+============================== */
+.about-section {
+    padding: 70px 0;
+    background: var(--light-gray);
+}
+
+.about-section h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    color: var(--gray);
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.about-section img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ==============================
+   BENEFIT CARDS
+============================== */
+.benefit-card {
+    background: var(--white);
+    padding: 25px 20px;
+    border-radius: 10px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+}
+
+.benefit-icon {
+    font-size: 38px;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+/* ==============================
+   SOLUTIONS SECTION
+============================== */
+.solution-card {
+    padding: 25px;
+    background: var(--light-green);
+    border-radius: 10px;
+    height: 100%;
+}
+
+.solution-card h4 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.solution-card p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* ==============================
+   PAGE HEADER
+============================== */
+.page-header {
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+
+    background-image:
+        linear-gradient(rgba(0,40,20,0.65),
+                        rgba(0,40,20,0.65)),
+        url("https://www.miamidadepa.gov/resources-pa/images/slider/agriculture-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.page-header h1 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+/* ==============================
+   CONTACT SECTION
+============================== */
+.contact-section {
+    padding: 35px 0;
+    background: var(--white);
+}
+
+.contact-section .section-title {
+    margin-bottom: 20px;
+}
+
+.contact-section .section-title h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.contact-section .section-title p {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* Contact Information */
+.contact-info {
+    background: var(--light-green);
+    padding: 20px;
+    border-radius: 10px;
+    height: 100%;
+}
+
+.contact-info h4 {
+    font-weight: 700;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* Contact Form */
+.contact-form {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.contact-form h4 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.contact-form label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    margin-bottom: 12px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px rgba(25,135,84,0.10);
+}
+
+.contact-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* ==============================
+   LOGIN & SIGNUP
+============================== */
+.auth-section {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 15px;
+    background: var(--light-gray);
+}
+
+.auth-box {
+    width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    background: var(--white);
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.auth-box h2 {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.auth-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+.auth-box input:focus {
+    border-color: var(--primary);
+}
+
+.auth-box button {
+    width: 100%;
+}
+
+/* ==============================
+   CALL TO ACTION
+============================== */
+.cta-section {
+    padding: 55px 0;
+    background: var(--dark-green);
+    color: var(--white);
+    text-align: center;
+}
+
+.cta-section h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.cta-section p {
+    margin-bottom: 20px;
+}
+
+.cta-btn {
+    display: inline-block;
+    background: var(--white);
+    color: var(--dark-green);
+    padding: 11px 25px;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.cta-btn:hover {
+    background: var(--light-green);
+    color: var(--dark-green);
+}
+
+/* ==============================
+   FOOTER
+============================== */
+.footer {
+    background: #102c20;
+    color: var(--white);
+    padding: 35px 0 15px;
+}
+
+.footer h3 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 14px;
+    color: #dddddd;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    margin-top: 20px;
+    padding-top: 15px;
+}
+
+.footer-bottom p {
+    margin-bottom: 0;
+}
+
+/* ==============================
+   FOCUS ACCESSIBILITY
+============================== */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+label:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+}
+
+/* ==============================
+   TABLET RESPONSIVE
+============================== */
+@media (max-width: 991px) {
+
+    .menu-links {
+        gap: 15px;
+    }
+
+    .menu-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .category-card img {
+        height: 220px;
+    }
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+============================== */
+@media (max-width: 767px) {
+
+    .navbar .container {
+        position: relative;
+        flex-wrap: wrap;
+    }
+
+    .menu-icon {
+        display: block;
+        margin-left: auto;
+    }
+
+    .menu-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        margin: 15px 0 0;
+        padding: 10px 0;
+        border-top: 1px solid #eeeeee;
+    }
+
+    #menu-toggle:checked ~ .menu-links {
+        display: flex;
+    }
+
+    .menu-links a {
+        width: 100%;
+        padding: 10px 5px;
+        font-size: 14px;
+    }
+
+    .menu-links .nav-btn {
+        width: auto;
+        margin-top: 8px;
+        padding: 9px 20px;
+    }
+
+    .hero {
+        min-height: 450px;
+        text-align: center;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding: 35px 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .section-title h2 {
+        font-size: 27px;
+    }
+
+    .category-card img {
+        height: 210px;
+    }
+
+    .product-img {
+        height: 200px;
+    }
+
+    .about-section {
+        padding: 45px 0;
+    }
+
+    .page-header {
+        min-height: 200px;
+    }
+
+    .page-header h1 {
+        font-size: 32px;
+    }
+
+    .contact-section {
+        padding: 25px 0;
+    }
+
+    .contact-section .section-title {
+        margin-bottom: 15px;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 18px;
+    }
+
+    .auth-box {
+        padding: 25px 20px;
+    }
+
+    .cta-section {
+        padding: 40px 15px;
+    }
+}
+
+/* ==============================
+   SMALL MOBILE
+============================== */
+@media (max-width: 480px) {
+
+    .navbar-brand {
+        font-size: 24px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .section-title h2 {
+        font-size: 24px;
+    }
+
+    .category-card img {
+        height: 190px;
+    }
+
+    .page-header {
+        min-height: 180px;
+    }
+
+    .page-header h1 {
+        font-size: 27px;
+    }
+
+    .contact-section {
+        padding: 20px 0;
+    }
+
+    .contact-section .section-title h2 {
+        font-size: 24px;
+    }
+
+    .contact-form textarea {
+        min-height: 75px;
+    }
+
+    .footer {
+        padding: 25px 0 12px;
+    }
+}
