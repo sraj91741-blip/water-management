@@ -1,12 +1,12 @@
 
-/* ==============================
+/* =====================================
    GOOGLE FONT
-============================== */
+===================================== */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
-/* ==============================
+/* =====================================
    ROOT VARIABLES
-============================== */
+===================================== */
 :root {
     --primary: #198754;
     --dark-green: #12643e;
@@ -17,9 +17,9 @@
     --light-gray: #f5f7f5;
 }
 
-/* ==============================
+/* =====================================
    GLOBAL SETTINGS
-============================== */
+===================================== */
 * {
     margin: 0;
     padding: 0;
@@ -28,6 +28,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 85px;
 }
 
 body {
@@ -35,6 +36,7 @@ body {
     color: var(--dark);
     background: var(--white);
     line-height: 1.6;
+    overflow-x: clip;
 }
 
 a {
@@ -50,28 +52,39 @@ section {
     width: 100%;
 }
 
-/* ==============================
-   NAVBAR
-============================== */
+/* =====================================
+   STICKY NAVBAR
+===================================== */
 .navbar {
-    background: var(--dark);
-    padding: 15px 0;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0);
-    position: sticky;
+    width: 100%;
+    min-height: 70px;
+    background: var(--white);
+    padding: 12px 0;
+    position: sticky !important;
     top: 0;
-    z-index: 1000;
+    left: 0;
+    z-index: 99999;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
 }
 
 .navbar-brand {
-    color: var(--primary);
-    font-size: 28px;
+    font-size: 27px;
     font-weight: 700;
+    color: var(--primary);
 }
 
 .navbar-brand:hover {
     color: var(--dark-green);
 }
 
+/* Desktop Navigation */
 .menu-links {
     display: flex;
     align-items: center;
@@ -94,7 +107,7 @@ section {
 .menu-links .nav-btn {
     background: var(--primary);
     color: var(--white);
-    padding: 9px 20px;
+    padding: 10px 20px;
     border-radius: 5px;
 }
 
@@ -103,27 +116,30 @@ section {
     color: var(--white);
 }
 
+/* Hide Checkbox */
 #menu-toggle {
     display: none;
 }
 
+/* Hide Hamburger on Desktop */
 .menu-icon {
     display: none;
-    font-size: 28px;
-    cursor: pointer;
+    font-size: 30px;
     color: var(--primary);
+    cursor: pointer;
+    user-select: none;
 }
 
-/* ==============================
+/* =====================================
    HERO SECTION
-============================== */
+===================================== */
 .hero {
     min-height: 600px;
     display: flex;
     align-items: center;
     background-image:
-        linear-gradient(rgba(0, 40, 20, 0.555),
-                        rgba(0, 40, 20, 0.37)),
+        linear-gradient(rgba(0,40,20,0.55),
+                        rgba(0,40,20,0.55)),
         url("https://www.miamidadepa.gov/resources-pa/images/slider/agriculture-banner.jpg");
     background-size: cover;
     background-position: center;
@@ -132,7 +148,7 @@ section {
 
 .hero-content {
     max-width: 650px;
-    color: var(--dark);
+    color: var(--white);
 }
 
 .hero-content h1 {
@@ -146,9 +162,9 @@ section {
     margin-bottom: 25px;
 }
 
-/* ==============================
+/* =====================================
    BUTTONS
-============================== */
+===================================== */
 .btn-green {
     display: inline-block;
     background: var(--primary);
@@ -167,9 +183,9 @@ section {
     color: var(--white);
 }
 
-/* ==============================
+/* =====================================
    SECTION TITLE
-============================== */
+===================================== */
 .section-title {
     margin-bottom: 40px;
 }
@@ -186,9 +202,9 @@ section {
     font-size: 15px;
 }
 
-/* ==============================
+/* =====================================
    CATEGORY CARDS
-============================== */
+===================================== */
 .category-card {
     background: var(--white);
     border-radius: 10px;
@@ -228,9 +244,9 @@ section {
     font-weight: 600;
 }
 
-/* ==============================
+/* =====================================
    PRODUCT CARDS
-============================== */
+===================================== */
 .product-card {
     background: var(--white);
     border-radius: 10px;
@@ -281,9 +297,9 @@ section {
     color: var(--white);
 }
 
-/* ==============================
+/* =====================================
    ABOUT SECTION
-============================== */
+===================================== */
 .about-section {
     padding: 70px 0;
     background: var(--light-gray);
@@ -306,9 +322,9 @@ section {
     border-radius: 10px;
 }
 
-/* ==============================
+/* =====================================
    BENEFIT CARDS
-============================== */
+===================================== */
 .benefit-card {
     background: var(--white);
     padding: 25px 20px;
@@ -329,9 +345,9 @@ section {
     margin-bottom: 15px;
 }
 
-/* ==============================
+/* =====================================
    SOLUTIONS SECTION
-============================== */
+===================================== */
 .solution-card {
     padding: 25px;
     background: var(--light-green);
@@ -350,9 +366,9 @@ section {
     font-size: 14px;
 }
 
-/* ==============================
+/* =====================================
    PAGE HEADER
-============================== */
+===================================== */
 .page-header {
     min-height: 250px;
     display: flex;
@@ -360,12 +376,10 @@ section {
     justify-content: center;
     text-align: center;
     color: var(--white);
-
     background-image:
         linear-gradient(rgba(0,40,20,0.65),
                         rgba(0,40,20,0.65)),
         url("https://www.miamidadepa.gov/resources-pa/images/slider/agriculture-banner.jpg");
-
     background-size: cover;
     background-position: center;
 }
@@ -381,9 +395,9 @@ section {
     margin-bottom: 0;
 }
 
-/* ==============================
+/* =====================================
    CONTACT SECTION
-============================== */
+===================================== */
 .contact-section {
     padding: 35px 0;
     background: var(--white);
@@ -469,9 +483,9 @@ section {
     resize: vertical;
 }
 
-/* ==============================
-   LOGIN & SIGNUP
-============================== */
+/* =====================================
+   LOGIN AND SIGNUP
+===================================== */
 .auth-section {
     min-height: 85vh;
     display: flex;
@@ -514,9 +528,9 @@ section {
     width: 100%;
 }
 
-/* ==============================
+/* =====================================
    CALL TO ACTION
-============================== */
+===================================== */
 .cta-section {
     padding: 55px 0;
     background: var(--dark-green);
@@ -548,9 +562,9 @@ section {
     color: var(--dark-green);
 }
 
-/* ==============================
+/* =====================================
    FOOTER
-============================== */
+===================================== */
 .footer {
     background: #102c20;
     color: var(--white);
@@ -578,9 +592,9 @@ section {
     margin-bottom: 0;
 }
 
-/* ==============================
-   FOCUS ACCESSIBILITY
-============================== */
+/* =====================================
+   ACCESSIBILITY
+===================================== */
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
@@ -591,13 +605,13 @@ label:focus-visible {
     outline-offset: 3px;
 }
 
-/* ==============================
+/* =====================================
    TABLET RESPONSIVE
-============================== */
+===================================== */
 @media (max-width: 991px) {
 
     .menu-links {
-        gap: 15px;
+        gap: 14px;
     }
 
     .menu-links a {
@@ -617,48 +631,94 @@ label:focus-visible {
     }
 }
 
-/* ==============================
-   MOBILE RESPONSIVE
-============================== */
-@media (max-width: 767px) {
+/* =====================================
+   MOBILE RESPONSIVE NAVBAR
+===================================== */
+@media screen and (max-width: 767px) {
 
-    .navbar .container {
-        position: relative;
+    .navbar {
+        position: sticky !important;
+        top: 0 !important;
+        width: 100%;
+        min-height: 65px;
+        z-index: 99999 !important;
+        background: #ffffff !important;
+        padding: 12px 0;
+    }
+
+    .navbar-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
         flex-wrap: wrap;
+        position: relative;
     }
 
-    .menu-icon {
+    .navbar-brand {
+        font-size: 24px;
+    }
+
+    /* Checkbox */
+    #menu-toggle {
         display: block;
-        margin-left: auto;
+        position: absolute;
+        opacity: 0;
+        width: 1px;
+        height: 1px;
+        pointer-events: none;
     }
 
+    /* Hamburger */
+    .menu-icon {
+        display: block !important;
+        font-size: 30px;
+        color: #198754;
+        cursor: pointer;
+        padding: 5px 10px;
+        margin-left: auto;
+        z-index: 100001;
+    }
+
+    /* Mobile Menu Hidden */
     .menu-links {
-        display: none;
+        display: none !important;
         width: 100%;
         flex-direction: column;
-        align-items: flex-start;
+        align-items: stretch;
         gap: 0;
-        margin: 15px 0 0;
+        margin: 12px 0 0;
         padding: 10px 0;
+        background: #ffffff;
         border-top: 1px solid #eeeeee;
     }
 
+    /* Mobile Menu Open */
     #menu-toggle:checked ~ .menu-links {
-        display: flex;
+        display: flex !important;
     }
 
     .menu-links a {
+        display: block;
         width: 100%;
-        padding: 10px 5px;
-        font-size: 14px;
+        padding: 12px 15px;
+        font-size: 15px;
+        color: #18352a;
+    }
+
+    .menu-links a:hover {
+        background: #e9f7ef;
+        color: #198754;
     }
 
     .menu-links .nav-btn {
-        width: auto;
-        margin-top: 8px;
-        padding: 9px 20px;
+        width: fit-content;
+        margin: 8px 15px;
+        padding: 10px 22px;
+        background: #198754;
+        color: #ffffff;
     }
 
+    /* Hero */
     .hero {
         min-height: 450px;
         text-align: center;
@@ -677,6 +737,7 @@ label:focus-visible {
         font-size: 14px;
     }
 
+    /* Section */
     .section-title h2 {
         font-size: 27px;
     }
@@ -693,6 +754,7 @@ label:focus-visible {
         padding: 45px 0;
     }
 
+    /* Page Header */
     .page-header {
         min-height: 200px;
     }
@@ -701,6 +763,7 @@ label:focus-visible {
         font-size: 32px;
     }
 
+    /* Contact */
     .contact-section {
         padding: 25px 0;
     }
@@ -714,22 +777,32 @@ label:focus-visible {
         padding: 18px;
     }
 
+    /* Login */
     .auth-box {
         padding: 25px 20px;
     }
 
+    /* CTA */
     .cta-section {
         padding: 40px 15px;
     }
 }
 
-/* ==============================
-   SMALL MOBILE
-============================== */
-@media (max-width: 480px) {
+/* =====================================
+   SMALL MOBILE RESPONSIVE
+===================================== */
+@media screen and (max-width: 480px) {
 
     .navbar-brand {
-        font-size: 24px;
+        font-size: 22px;
+    }
+
+    .menu-icon {
+        font-size: 27px;
+    }
+
+    .menu-links a {
+        font-size: 14px;
     }
 
     .hero {
